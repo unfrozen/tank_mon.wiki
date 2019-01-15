@@ -2,7 +2,7 @@
 
 Here is an actual project for the STM8, specifically the stm8s103f3.
 
-The "Tank Monitor" is a system to display the amount of water in a tank, and to give useful information on water usage. This is designed for an International Bulk Container ("tote"), but other water tanks can use this if there is a way to mount the ultrasonic sender on the inside, pointed down.
+The "Tank Monitor" is a system to display the amount of water in a tank, and to give useful information on water usage. I am using an International Bulk Container ("tote"), but other water tanks can use this if there is a way to mount the ultrasonic sender on the inside, pointed down.
 
 All parts of this system are very inexpensive and easily bought on eBay. CPU module: $1.03, Display: $1.88, Range Finder: $1.25, Wires: $0.25 You will also need a 5-volt power supply. A cheap micro-USB cell phone charger is probably fine. The CPU programmer is $2.50
 
